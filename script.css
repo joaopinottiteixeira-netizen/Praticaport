@@ -1,0 +1,16 @@
+body{
+    background-color: black;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWZxScRluDeM_TTfTzi7pcruYoAqyS4JY_F2k89JqOrA&s=10);
+    background-size: 100%;
+
+}
+h1{
+    color: red;
+}
+button{
+    background-color: yellow;
+    color: red;
+}
+p{
+    color: red;
+}
